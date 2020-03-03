@@ -1,0 +1,1 @@
+En esta tarea se implementaran sockets para dar una funcion de mensajeria sobre un proyecto en java, se creará un socket cliente y un socket server siendo este ultimo el encargado de conectarse a un puerto y leer los mensajes y el socket cliente el encargado de enviarlos a ese mismo puerto sobre el que se encontrara conectado el socket server.
